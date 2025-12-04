@@ -1,0 +1,408 @@
+2025-11-13 09:19:39.947	
+2025-11-13T09:19:39.947+06:00  INFO 1 --- [handler-2058968] [abs-mib-finservice,8ddc4c813419a54d3bf050ca1d41530e,be916b7dceeb9a1f] k.a.m.controller.v1.IPCController        : IpcController.checkComplexStatus() request: 941769FUXEVI9409, response: IpcBaseResponse(state=null, code=0, message=null, card=null, action=null, balance=null, refNumber=null, data=IPCStatusResponseDto(pinTryCounter=0, isCardActive=true, isSmsNotificationActive=false, smsAssignedPhone=+996551094494, expiryDate=3304, queryCardInfo={CARD_SUFIKS=900906940, REC_DATE=2025-04-16T00:00:00, BASE_SUPP=1, CTIME=2025-05-22T05:15:47, STATUS1=0, RENEW=J, CARD_NUM=941769, PIN_FLAG=1, PVV_1=9508, CARD=9417699009069409, STOP_CAUSE=0, GROUPC=01, F_NAMES=ISMANALI , CLIENT_ID=00883453, SEQUENCE_NR=091, BANK_C=19, COND_SET=015, EXPIRY1=2033-04-30T00:00:00, RISK_LEVEL=Ai, DESIGN_ID=20, STATUS_CHANGE_DATE=2025-04-16T17:52:43, CL_ROLE=1, CHIP_APP_ID=7547, SURNAME=BAKIROV, RENEW1_DATE=2025-04-17T00:00:00, CARD_NAME=ISMANALI BAKIROV, MC_NAME=BAKIROV/ISMANALI, U_COD9=021, RENEW_DATE=2025-04-17T00:00:00, CMPG_NAME=KUMU IM. B.SYDYKOVA/0424, STATUS2=0, F_NAME1=ISMANALI, ICO_EXPORT=1, WAIVED_EMB=0}, ipcClientId=00883453))
+2025-11-13 09:19:39.760	
+2025-11-13T09:19:39.760+06:00  INFO 1 --- [handler-2058967] [abs-mib-finservice,22ba5041b755ae2f9127b40161281360,1009bd093cfd1e10] k.a.m.controller.v1.ProductController    : ProductController.account: 395873, found: OK
+2025-11-13 09:19:39.571	
+2025-11-13T09:19:39.571+06:00  INFO 1 --- [handler-2058966] [abs-mib-finservice,7496d36e7ff0aa87407aab52c332fbaf,9010569e3e5021e1] k.a.m.controller.v1.ProductController    : ProductController.account: 2039163, found: OK
+2025-11-13 09:19:39.385	
+2025-11-13T09:19:39.385+06:00  INFO 1 --- [handler-2058965] [abs-mib-finservice,7496d36e7ff0aa87407aab52c332fbaf,707dcf63590cb537] k.a.m.controller.v1.ProductController    : ProductController.account: 2039163, found: Продукт не найден!
+2025-11-13 09:19:39.192	
+2025-11-13T09:19:39.191+06:00 ERROR 1 --- [handler-2058963] [abs-mib-finservice,ce9575d14f1d78918c904b2f8de0695a,bf8bcb7640249c86] k.a.m.c.advice.ControllerAdvice          : ControllerAdvice.errorPoolException() throws: SERVICE_NOT_AVAILABLE
+2025-11-13 09:19:39.192	
+
+2025-11-13 09:19:39.192	
+	... 173 common frames omitted
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:636) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+
+2025-11-13 09:19:39.192	
+ORA-06512: at line 1
+2025-11-13 09:19:39.192	
+ORA-06512: at "AIYL_PROD_1904.MIB_PAYMENTS", line 1002
+2025-11-13 09:19:39.192	
+Caused by: oracle.jdbc.OracleDatabaseException: ORA-01422: exact fetch returns more than requested number of rows
+2025-11-13 09:19:39.192	
+	... 156 common frames omitted
+2025-11-13 09:19:39.192	
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:1164) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$call$5(JdbcTemplate.java:1223) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at com.zaxxer.hikari.pool.HikariProxyCallableStatement.execute(HikariProxyCallableStatement.java) ~[HikariCP-5.0.1.jar:na]
+2025-11-13 09:19:39.192	
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-5.0.1.jar:na]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.OraclePreparedStatementWrapper.execute(OraclePreparedStatementWrapper.java:1009) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.OracleCallableStatement.execute(OracleCallableStatement.java:4278) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.OraclePreparedStatement.execute(OraclePreparedStatement.java:3940) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.OraclePreparedStatement.executeInternal(OraclePreparedStatement.java:3745) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.OracleStatement.doExecuteWithTimeout(OracleStatement.java:1310) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.OracleStatement.executeSQLStatement(OracleStatement.java:1530) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4CCallableStatement.executeForRows(T4CCallableStatement.java:1047) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4CCallableStatement.doOall8(T4CCallableStatement.java:147) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4C8Oall.doOALL(T4C8Oall.java:497) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4CTTIfun.doRPC(T4CTTIfun.java:298) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4CTTIfun.receive(T4CTTIfun.java:770) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4C8Oall.processError(T4C8Oall.java:1150) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:563) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:629) ~[ojdbc8-21.9.0.0.jar:21.9.0.0.0]
+2025-11-13 09:19:39.192	
+
+2025-11-13 09:19:39.192	
+ORA-06512: at line 1
+2025-11-13 09:19:39.192	
+ORA-06512: at "AIYL_PROD_1904.MIB_PAYMENTS", line 1002
+2025-11-13 09:19:39.192	
+Caused by: java.sql.SQLException: ORA-01422: exact fetch returns more than requested number of rows
+2025-11-13 09:19:39.192	
+	at java.base/java.lang.VirtualThread.run(Unknown Source) ~[na:na]
+2025-11-13 09:19:39.192	
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.valves.RemoteIpValve.invoke(RemoteIpValve.java:735) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:225) ~[spring-security-config-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:145) ~[spring-security-oauth2-resource-server-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:181) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.18.jar:10.1.18]
+2025-11-13 09:19:39.192	
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.18.jar:6.0]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.18.jar:6.0]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:189) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:261) ~[spring-web-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]
+2025-11-13 09:19:39.192	
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[na:na]
+2025-11-13 09:19:39.192	
+	at kg.ab.mibservice.controller.v1.ExternalTransferController$$SpringCGLIB$$0.swiftGrossClearing(<generated>) ~[classes/:1.0.0.4.39916]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:717) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.invoke(AuthorizationManagerBeforeMethodInterceptor.java:198) ~[spring-security-core-6.2.1.jar:6.2.1]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.validation.beanvalidation.MethodValidationInterceptor.invoke(MethodValidationInterceptor.java:174) ~[spring-context-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:351) ~[spring-aop-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.192	
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]
+2025-11-13 09:19:39.192	
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[na:na]
+2025-11-13 09:19:39.192	
+	at kg.ab.mibservice.controller.v1.ExternalTransferController.swiftGrossClearing(ExternalTransferController.java:76) ~[classes/:1.0.0.4.39916]
+2025-11-13 09:19:39.192	
+	at kg.ab.mibservice.service.sgc.SGCServiceImpl.sendRequest(SGCServiceImpl.java:56) ~[classes/:1.0.0.4.39916]
+2025-11-13 09:19:39.191	
+	at kg.ab.mibservice.service.handler.DbFunctionHandler.callFunction(DbFunctionHandler.java:29) ~[classes/:1.0.0.4.39916]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.core.simple.SimpleJdbcCall.execute(SimpleJdbcCall.java:198) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.core.simple.AbstractJdbcCall.doExecute(AbstractJdbcCall.java:372) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.core.simple.AbstractJdbcCall.executeCallInternal(AbstractJdbcCall.java:412) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.core.JdbcTemplate.call(JdbcTemplate.java:1222) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:1183) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1548) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:116) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+	at org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:112) ~[spring-jdbc-6.1.3.jar:6.1.3]
+2025-11-13 09:19:39.191	
+org.springframework.jdbc.BadSqlGrammarException: CallableStatementCallback; bad SQL grammar [{? = call AIYL_PROD_1904.MIB_PAYMENTS.CREATE_CLEARING(?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)}]
+2025-11-13 09:19:39.191	
+
+2025-11-13 09:19:39.191	
+2025-11-13T09:19:39.190+06:00 ERROR 1 --- [handler-2058963] [abs-mib-finservice,ce9575d14f1d78918c904b2f8de0695a,bf8bcb7640249c86] k.a.m.service.sgc.SGCServiceImpl         : ExternalTransferServiceImpl.sendRequest throws: ()
+2025-11-13 09:19:39.159	
+2025-11-13T09:19:39.159+06:00  INFO 1 --- [handler-2058964] [abs-mib-finservice,7496d36e7ff0aa87407aab52c332fbaf,9d1bd758ec71a357] k.a.m.controller.v1.ProductController    : ProductController.account: 2039163, found: OK
+2025-11-13 09:19:39.110	
+ExternalTransferValidator.validateAccount(), restClaimSum: 0.0 account: 1350412015052252
+2025-11-13 09:19:39.110	
+2025-11-13T09:19:39.109+06:00  INFO 1 --- [handler-2058963] [abs-mib-finservice,ce9575d14f1d78918c904b2f8de0695a,bf8bcb7640249c86] k.a.m.s.v.ExternalTransferValidator      : 
+2025-11-13 09:19:39.108	
+2025-11-13T09:19:39.107+06:00  INFO 1 --- [handler-2058962] [abs-mib-finservice,24bfe939074200809a4721e5b43fd5e8,8bf781d8fb0d2759] k.a.m.controller.v1.ProductController    : ProductController.account: 1399602, found: OK
+2025-11-13 09:19:39.107	
+2025-11-13T09:19:39.106+06:00  INFO 1 --- [handler-2058963] [abs-mib-finservice,ce9575d14f1d78918c904b2f8de0695a,bf8bcb7640249c86] k.a.m.c.v1.ExternalTransferController    : ExternalTransferController.swiftGrossClearing request: SGCRequest(purpose=Заработная плата агитатора , transferType=CLEARING, senderAccount=1350412015052252, receiverAccount=1242070038719794, receiverName=Кудайбердиева Бермет Анарбаевна, receiverBik=124001, agentBik=null, receiverKPP=null, paymentCode=44001100, amount=10000.0, currency=417, commissionKind=null, receiverInn=11010196300211, commission=0.0, receiverAddress=null)
